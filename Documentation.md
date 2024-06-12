@@ -13,7 +13,7 @@ This project investigates the feasibility of utilizing dataspaces with a focus o
 
 The Login Interface serves as the initial access point to the system, facilitating authentication for users. The primary purpose of the Login Interface is to authenticate users and grant access to the system based on their roles: bank, tax advisor, or company.
 
-### Components
+#### Login components:
 
 a. **Username Field**: This input field prompts users to enter their username or registered email address.
 
@@ -33,7 +33,7 @@ Each data connector performs the following functions:
 
 ### 3. Dashboard Interface
 The Dashboard Interface serves as the central hub for users post-authentication, offering a comprehensive overview of available functionalities and navigation options within the system.
-### Components
+#### Dashboard Components
 
 a. **Home Interface**: The default landing page accessible from the Dashboard Interface, providing users with an overview of their connector status and relevant information.
 
@@ -44,7 +44,7 @@ c. **Send Interface**: A designated area allowing users to initiate an outgoing 
 ### 4. Backend Services
 The backend services handle the core logic of the dataspace application, managing connections, data exchanges, and compliance monitoring.
 
-### Components (to be implemented)
+#### Components (to be implemented)
 1. **Connection Manager**:
    - **Functionality**: Manages the establishment, maintenance, and termination of connections between data connectors.
    - **Security**: Ensures secure connections using encryption protocols.
