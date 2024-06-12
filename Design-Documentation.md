@@ -1,12 +1,12 @@
 # Design Documentation
 
 ## Introduction
-With the rise in data exchange among sectors such as finance, legal, healthcare, and government, there is a growing need for seamless data interoperability while ensuring compliance with data usage policies and local regulations. Dataspace aims to address these challenges by creating a secure and efficient environment for data sharing.
+With the rise in data exchange among sectors such as finance, legal, and government, there is a growing need for seamless data interoperability while ensuring compliance with data usage policies and local regulations. Dataspace aims to address these challenges by creating a secure and efficient environment for data sharing.
 
 This project investigates the feasibility of utilizing dataspaces with a focus on data sovereignty. It involves evaluating the maturity of dataspaces, identifying crucial components, and assessing the ease of deployment. The ultimate objective is to facilitate secure and compliant data sharing among diverse entities.
 
 ## Component Diagram
-![Component Diagram](./design_documentation_images/component-diagram.png)
+![Component Diagram](Documentation/design_documentation_images/component-diagram.png)
 
 ## Components
 ###1. Login Interface
