@@ -1,5 +1,3 @@
-# Design Documentation
-
 ## Introduction
 With the rise in data exchange among sectors such as finance, legal, and government, there is a growing need for seamless data interoperability while ensuring compliance with data usage policies and local regulations. Dataspace aims to address these challenges by creating a secure and efficient environment for data sharing.
 
