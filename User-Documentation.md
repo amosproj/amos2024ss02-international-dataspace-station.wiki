@@ -10,11 +10,7 @@ To execute the final program, ensure that all the requirements are installed (re
 This will create three containers, each representing one connector (for the roles of bank, company and tax advisor) as well as an additional container representing the app.
 
 ## Login Page
-In order to access the login page, enter localhost:3000. This opens the login page, where the user can choose what role they want to log in as:
-
-
-***
-
+In order to access the login page, enter localhost:3000. This opens the login page, where the user can choose what role they want to log in as.
 
 ## User Page
 After a successful login the user will see their main page, where they can navigate, using the sidebar on the left side of the page, to different functionalities. 
