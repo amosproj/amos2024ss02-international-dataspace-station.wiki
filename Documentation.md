@@ -25,7 +25,6 @@ c. **Login Button**: This button initiates the authentication process upon user 
 ### 2. Data Connectors
 Data connectors are the core components that enable secure and effective communication and data exchange between different entities. They facilitate the connection of multiple data endpoints, increasing the pool of available data and accelerating the data economy.
 
-#### Design
 Each data connector performs the following functions:
 1. **Connectivity Validation**: Ensures secure connection establishment with data sources or destinations.
 2. **Data Exchange**: Manages secure data transfer, including encryption and decryption processes.
