@@ -13,7 +13,7 @@ This project investigates the feasibility of utilizing dataspaces with a focus o
 
 The Login Interface serves as the initial access point to the system, facilitating authentication for users. The primary purpose of the Login Interface is to authenticate users and grant access to the system based on their roles: bank, tax advisor, or company.
 
-##### Components:
+#### Components
 
 a. **Username Field**: This input field prompts users to enter their username or registered email address.
 
