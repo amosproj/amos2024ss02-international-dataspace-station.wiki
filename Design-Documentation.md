@@ -6,7 +6,7 @@ With the rise in data exchange among sectors such as finance, legal, and governm
 This project investigates the feasibility of utilizing dataspaces with a focus on data sovereignty. It involves evaluating the maturity of dataspaces, identifying crucial components, and assessing the ease of deployment. The ultimate objective is to facilitate secure and compliant data sharing among diverse entities.
 
 ## Component Diagram
-![Component Diagram](Documentation/design_documentation_images/component-diagram.png)
+![Component Diagram](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Documentation/design_documentation_images/component-diagram.png)
 
 ## Components
 ###1. Login Interface
