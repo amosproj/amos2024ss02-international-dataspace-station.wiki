@@ -28,4 +28,5 @@ The **Send** page offers the possibility to send the data to the chosen connecto
 
 ### Receive
 The **Receive** page offers the possibility to view the previously exchanged files, as well as the possibility to download or delete them.
+![](src/frontend/public/logo.png)
 ***
