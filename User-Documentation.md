@@ -37,29 +37,43 @@ In each case the user will be automatically redirected to the login page of the 
 
 ## Login Page
 The login page redirects the user to the next page where they can enter the username and the password required to log in.
-![login_page1.png](user_documentation_images%2Flogin_page1.png)
-![login_page2.png](user_documentation_images%2Flogin_page2.png)
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/login_page1.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/login_page2.png)
+
 
 ## Home
 In the **Home** page the user can see whether the connectors for the backend and database are running. There is also a button to refresh the statuses.
-![home_page.png](user_documentation_images%2Fhome_page.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/home_page.png)
+
 
 ## Upload
 The **Upload** page allows the user to upload new files into their personal database.
-![upload_page1.png](user_documentation_images%2Fupload_page1.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/upload_page1.png)
+
 
 They can do so by clicking the button *Upload file* in the upper right corner.
-![upload_page2.png](user_documentation_images%2Fupload_page2.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/upload_page2.png)
+
 
 ## Download
 The **Download** page allows the user the possibility to download the files from other connectors.
-![download_page1.png](user_documentation_images%2Fdownload_page1.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/download_page1.png)
+
 
 In order to do so, the user has to choose the connector from whom they want to download the file and next, choose the desired file.
-![download_page2.png](user_documentation_images%2Fdownload_page2.png)
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/download_page2.png)
 
 After the negotiation takes place, the user receives a new tab called *Negotiated Contracts* where they can download the file for which the negotiation has been completed.
 
-![download_page3.png](user_documentation_images%2Fdownload_page3.png)
-![download_page4.png](user_documentation_images%2Fdownload_page4.png)
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/download_page3.png)
+
+
+![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/Deliverables/sprint-12/user_documentation_images/download_page4.png)
+
 ***
