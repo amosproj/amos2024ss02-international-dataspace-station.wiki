@@ -2,31 +2,64 @@
 With the increase of data exchange between organizations and other independent instances such as finance, legal, healthcare, government, etc the need of ease of data interoperability while still adhering to data usage, policies, and compliance to local legalizations is becoming significant. Dataspace is the envisioned solutions to tackle these challenges.
 
 # Project Mission
-Explore the feasibility of dataspace usage in regard to data sovereignty. This includes the testing the maturity of dataspace, which components are important and ease of deployment
+Explore the feasibility of dataspace usage in regard to data sovereignty. This includes the testing the maturity of dataspace, which components are important and ease of deployment.
 
 # Usage
-To execute the final program, ensure that all the requirements are installed (refer to the build-documentation.md) and that the Docker Daemon is running. Next run the command docker compose up in the src directory.
+To execute the final program, ensure that all the requirements are installed (refer to the build-documenation.pdf) and that the Docker Daemon is running. 
 
-This will create three containers, each representing one connector (for the roles of bank, company and tax advisor) as well as an additional container representing the app.
+Next you can run `docker compose up` (or `docker compose up --build` if you are running it for the first time) in the *src* folder, if you want to run all the elements. You can also run only the chosen elements. There are three roles to choose from: 
+ - company (written as *company*)
+ - tax advisor (written as *tax_advisor*)
+ - bank (written as *bank*)
+
+Each of the role has three different docker containers that should be running in order to ensure full functionality. In order to run each of the elements separately, the following command should be run in the *src* folder `docker compose up <container_name>`. There are three container names that should be running:
+ - <company/tax_advisor/bank>
+ - <company/tax_advisor/bank>-frontend
+ - <company/tax_advisor/bank>-database
+
+After ensuring that all the steps have been executed successfully, the functionality can be accessed either locally or via the cloud (*see the section below*).
+
+## *Local* Usage
+In order to access the functionality locally, enter the one of the following addresses into the browser:
+ - `localhost:3001` for company 
+ - `localhost:3002` for tax advisor
+ - `localhost:3003` for bank
+
+In each case user will be automatically redirected to the `localhost:3000` and from there the login page for the respective role can be accessed.
+
+## *Cloud* Usage
+In order to acces the functionality via cloud, enter the following addresses into the browser:
+ - `https://company.amos.cloudness.dev/` for company
+ - `https://tax_advisor.amos.cloudness.dev/` for tax advisor
+ - `https://bank.amos.cloudness.dev/` for bank
+
+In each case the user will be automatically redirected to the login page of the respective role.
 
 ## Login Page
-In order to access the login page, enter localhost:3000. This opens the login page, where the user can choose what role they want to log in as.
+The login page redirects the user to the next page where they can enter the username and the password required to log in.
+![login_page1.png](user_documentation_images%2Flogin_page1.png)
+![login_page2.png](user_documentation_images%2Flogin_page2.png)
 
-## User Page
-After a successful login the user will see their main page, where they can navigate, using the sidebar on the left side of the page, to different functionalities. 
+## Home
+In the **Home** page the user can see whether the connectors for the backend and database are running. There is also a button to refresh the statuses.
+![home_page.png](user_documentation_images%2Fhome_page.png)
 
-In the top right corner the user has the possibility to log out and go back to the login page.
+## Upload
+The **Upload** page allows the user to upload new files into their personal database.
+![upload_page1.png](user_documentation_images%2Fupload_page1.png)
 
-After choosing the desired role the user is forwarded to the login screen, where they have to enter the username and the password:
+They can do so by clicking the button *Upload file* in the upper right corner.
+![upload_page2.png](user_documentation_images%2Fupload_page2.png)
 
-### Home
-The **Home** page consists of two buttons. The first one shows the status of the connector that belongs to the logged-in user.
-The second one enables to create a connection between two connectors and do the contract definition and agreement.
+## Download
+The **Download** page allows the user the possibility to download the files from other connectors.
+![download_page1.png](user_documentation_images%2Fdownload_page1.png)
 
-### Send
-The **Send** page offers the possibility to send the data to the chosen connector. The user can choose the connector they want to send the data to, they have the possibility of uploading the data, and finally, sending the file itself.
+In order to do so, the user has to choose the connector from whom they want to download the file and next, choose the desired file.
+![download_page2.png](user_documentation_images%2Fdownload_page2.png)
 
-### Receive
-The **Receive** page offers the possibility to view the previously exchanged files, as well as the possibility to download or delete them.
-![](https://github.com/amosproj/amos2024ss02-international-dataspace-station/blob/main/src/frontend/public/logo.png)
+After the negotiation takes place, the user receives a new tab called *Negotiated Contracts* where they can download the file for which the negotiation has been completed.
+
+![download_page3.png](user_documentation_images%2Fdownload_page3.png)
+![download_page4.png](user_documentation_images%2Fdownload_page4.png)
 ***
